@@ -27,7 +27,8 @@
     "Nov 16",
     "Nov 23",
     "Nov 30",
-    "Dec 7"
+    "Dec 7",
+    "Dec 14"
   ],
   "weekDates": [
     "2026-03-23",
@@ -49,7 +50,8 @@
     "2026-11-16",
     "2026-11-23",
     "2026-11-30",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
   ],
   "assets": [
     {
@@ -79,6 +81,7 @@
         -0.5,
         -1,
         -0.5,
+        -0.5,
         -0.5
       ],
       "idx": "S&P 500",
@@ -103,7 +106,8 @@
         7416.59,
         7237.17,
         7344.72998,
-        7222.540039
+        7222.540039,
+        6984.580078
       ],
       "mo": 6369,
       "yr": 5280,
@@ -133,7 +137,8 @@
         7549.93994140625,
         7416.58984375,
         7237.169922,
-        7344.72998
+        7344.72998,
+        7222.540039
       ],
       "moVals": [
         6909.509766,
@@ -155,7 +160,8 @@
         7690.72998046875,
         7623.68017578125,
         7580.069824,
-        7376.859863
+        7376.859863,
+        7561.669922
       ],
       "yrVals": [
         5667.560059,
@@ -177,7 +183,8 @@
         6672.41015625,
         6705.1201171875,
         6849.089844,
-        6870.399902
+        6870.399902,
+        6827.410156
       ]
     },
     {
@@ -207,7 +214,8 @@
         -1,
         -1,
         -0.5,
-        -1
+        -1,
+        -0.5
       ],
       "idx": "Nasdaq-100",
       "unit": "pts",
@@ -231,7 +239,8 @@
         27197.152,
         26746.096,
         27065.431641,
-        26454.183594
+        26454.183594,
+        25951.630859
       ],
       "mo": null,
       "yr": null,
@@ -260,7 +269,8 @@
         27907.630859375,
         27197.150390625,
         26746.099609,
-        27065.429688
+        27065.429688,
+        26454.179688
       ],
       "moVals": [
         25012.619141,
@@ -282,7 +292,8 @@
         29529.349609375,
         28957.529296875,
         28384.849609,
-        26989.990234
+        26989.990234,
+        27943.740234
       ],
       "yrVals": [
         19753.970703,
@@ -304,7 +315,8 @@
         24799.919921875,
         24873.849609375,
         25434.890625,
-        25692.050781
+        25692.050781,
+        25196.730469
       ]
     },
     {
@@ -334,7 +346,8 @@
         0,
         -0.5,
         0,
-        -0.5
+        -0.5,
+        -1
       ],
       "idx": "IWM (Russell 2000 ETF)",
       "unit": "usd",
@@ -358,7 +371,8 @@
         272.94,
         265.74,
         273.600006,
-        271.44
+        271.44,
+        260.920013
       ],
       "mo": 225,
       "yr": 205,
@@ -387,7 +401,8 @@
         282.510009765625,
         272.94000244140625,
         265.73999,
-        273.600006
+        273.600006,
+        271.440002
       ],
       "moVals": [
         262.827026,
@@ -409,7 +424,8 @@
         271.2799987792969,
         275.75,
         279.329987,
-        273.670013
+        273.670013,
+        277.540009
       ],
       "yrVals": [
         200.614975,
@@ -431,7 +447,8 @@
         232.75999450683594,
         239.89999389648438,
         248.75,
-        250.770004
+        250.770004,
+        253.850006
       ]
     },
     {
@@ -461,7 +478,8 @@
         0,
         -0.5,
         0,
-        0
+        0,
+        -0.5
       ],
       "idx": "EFA (MSCI EAFE ETF)",
       "unit": "usd",
@@ -485,7 +503,8 @@
         102.64,
         98.76,
         100.43,
-        101.52
+        101.52,
+        97.529999
       ],
       "mo": 84,
       "yr": 80,
@@ -514,7 +533,8 @@
         104.95999908447266,
         102.63999938964844,
         98.760002,
-        100.43
+        100.43,
+        101.519997
       ],
       "moVals": [
         103.265869,
@@ -536,7 +556,8 @@
         102.87000274658203,
         102.62999725341797,
         103.370003,
-        101.889999
+        101.889999,
+        104.169998
       ],
       "yrVals": [
         79.513924,
@@ -558,7 +579,8 @@
         94.0199966430664,
         92.7300033569336,
         95.190002,
-        95.809998
+        95.809998,
+        96.5
       ]
     },
     {
@@ -588,6 +610,7 @@
         -0.5,
         -1,
         -0.5,
+        -0.5,
         -0.5
       ],
       "idx": "EEM (MSCI EM ETF)",
@@ -612,7 +635,8 @@
         58.89,
         57.83,
         59.759998,
-        58.03
+        58.03,
+        56.459999
       ],
       "mo": 52,
       "yr": 48.5,
@@ -641,7 +665,8 @@
         61.029998779296875,
         58.88999938964844,
         57.830002,
-        59.759998
+        59.759998,
+        58.029999
       ],
       "moVals": [
         62.017647,
@@ -663,7 +688,8 @@
         63.310001373291016,
         62.0099983215332,
         61.040001,
-        59.330002
+        59.330002,
+        60.919998
       ],
       "yrVals": [
         43.304256,
@@ -685,7 +711,8 @@
         54.310001373291016,
         53.65999984741211,
         54.32,
-        54.740002
+        54.740002,
+        54.240002
       ]
     },
     {
@@ -715,6 +742,7 @@
         0,
         -0.5,
         0,
+        0,
         0
       ],
       "idx": "Gold spot",
@@ -739,7 +767,8 @@
         3851.3,
         3636.8,
         3639.600098,
-        3784.800049
+        3784.800049,
+        3743.699951
       ],
       "mo": 4500,
       "yr": 3350,
@@ -769,7 +798,8 @@
         4030.199951171875,
         3864.199951171875,
         3651.399902,
-        3665.800049
+        3665.800049,
+        3784.800049
       ],
       "moVals": [
         5080.899902,
@@ -791,7 +821,8 @@
         4160.10009765625,
         4038.39990234375,
         3898.899902,
-        4074.899902
+        4074.899902,
+        3886.300049
       ],
       "yrVals": [
         3021.399902,
@@ -813,7 +844,8 @@
         4074.5,
         4094.199951171875,
         4254.899902,
-        4243
+        4243,
+        4328.299805
       ]
     },
     {
@@ -829,6 +861,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
@@ -867,7 +900,8 @@
         89.62,
         89.53,
         82.24,
-        86.72
+        86.72,
+        84.21
       ],
       "mo": 95,
       "yr": 62,
@@ -897,7 +931,8 @@
         89.62,
         89.53,
         81.42,
-        82.77
+        82.77,
+        83.58
       ],
       "moVals": [
         66.69,
@@ -919,7 +954,8 @@
         110.01,
         105.25,
         107.56,
-        94.37
+        94.37,
+        91.96
       ],
       "yrVals": [
         68.52,
@@ -941,7 +977,8 @@
         60.66,
         59.11,
         58.58,
-        60.23
+        60.23,
+        57.61
       ]
     },
     {
@@ -971,6 +1008,7 @@
         -1,
         -1,
         -1,
+        -1,
         -1
       ],
       "idx": "BTC-USD",
@@ -995,7 +1033,8 @@
         64639.46,
         61188.64,
         59959.484375,
-        46408.949219
+        46408.949219,
+        47585.773438
       ],
       "mo": 72000,
       "yr": 84946,
@@ -1025,7 +1064,8 @@
         73720.1171875,
         64893.9453125,
         61210.984375,
-        59535.660156
+        59535.660156,
+        47403.433594
       ],
       "moVals": [
         68003.765625,
@@ -1047,7 +1087,8 @@
         82017.6015625,
         80024.0078125,
         77434.75,
-        75747.578125
+        75747.578125,
+        64128.050781
       ],
       "yrVals": [
         86054.375,
@@ -1069,7 +1110,8 @@
         92093.875,
         88270.5625,
         90394.3125,
-        90405.640625
+        90405.640625,
+        88175.179688
       ]
     },
     {
@@ -1092,6 +1134,7 @@
         0,
         -0.5,
         -0.5,
+        0.5,
         0.5,
         0.5,
         0.5,
@@ -1124,7 +1167,8 @@
         89,
         98,
         97,
-        94
+        94,
+        99
       ],
       "mo": 115,
       "yr": 130,
@@ -1154,6 +1198,7 @@
         90,
         92,
         97,
+        96,
         96
       ],
       "moVals": [
@@ -1176,7 +1221,8 @@
         87,
         90,
         94,
-        93
+        93,
+        89
       ],
       "yrVals": [
         92,
@@ -1198,7 +1244,8 @@
         84,
         85,
         82,
-        79
+        79,
+        80
       ]
     },
     {
@@ -1228,6 +1275,7 @@
         0,
         -0.5,
         -0.5,
+        -0.5,
         -0.5
       ],
       "idx": "HY OAS (ICE BofA)",
@@ -1253,7 +1301,8 @@
         323,
         376,
         368,
-        355
+        355,
+        380
       ],
       "mo": 317,
       "yr": 420,
@@ -1283,7 +1332,8 @@
         330,
         343,
         363,
-        360
+        360,
+        363
       ],
       "moVals": [
         286,
@@ -1305,7 +1355,8 @@
         329,
         330,
         344,
-        342
+        342,
+        323
       ],
       "yrVals": [
         321,
@@ -1327,7 +1378,8 @@
         313,
         315,
         292,
-        285
+        285,
+        291
       ]
     },
     {
@@ -1357,7 +1409,8 @@
         -0.5,
         0.5,
         0,
-        0
+        0,
+        0.5
       ],
       "idx": "10Y US Treasury yield",
       "unit": "pct",
@@ -1382,7 +1435,8 @@
         5.15,
         4.92,
         4.94,
-        5.01
+        5.01,
+        4.88
       ],
       "mo": 4.35,
       "yr": 4.41,
@@ -1411,7 +1465,8 @@
         4.98,
         5.1,
         4.92,
-        4.93
+        4.93,
+        5.01
       ],
       "moVals": [
         4.08,
@@ -1433,7 +1488,8 @@
         5.15,
         5,
         4.94,
-        4.86
+        4.86,
+        5.15
       ],
       "yrVals": [
         4.25,
@@ -1455,7 +1511,8 @@
         4.13,
         4.04,
         4.02,
-        4.14
+        4.14,
+        4.19
       ]
     },
     {
@@ -1472,6 +1529,7 @@
         -1,
         0.5,
         0.5,
+        1,
         1,
         1,
         1,
@@ -1509,7 +1567,8 @@
         4,
         4,
         4,
-        4
+        4,
+        4.25
       ],
       "mo": 3.75,
       "yr": 4.5,
@@ -1529,6 +1588,7 @@
         3.75,
         3.75,
         3.75,
+        4,
         4,
         4,
         4,
@@ -1560,6 +1620,7 @@
         4,
         4,
         4,
+        4,
         4
       ],
       "yrVals": [
@@ -1582,7 +1643,8 @@
         4,
         4,
         4,
-        4
+        4,
+        3.75
       ]
     }
   ],
@@ -1608,5 +1670,5 @@
       "label": "Alternatives"
     }
   ],
-  "notes": "Apr 19 / Apr 20 duplicate weekly points were collapsed into a single Apr 20 entry. Weekly index values for Mar 23 / Mar 30 / Apr 13 for IWM, EFA, EEM, and BTC are reasonable approximations; Apr 20 values match the Apr 17/20 published levels. Aug 28 through Oct 23 allocation calls were reconstructed in the October 26 retrospective; commodities are neutral because the retrospective did not issue an explicit commodities call. Nasdaq / US Growth was added as a formal recommendation on Oct 23; earlier recommendation points are unavailable. Historical tooltip values use the closest available observation on or before each brief date and its 7-day, 30-day, and 365-day reference dates. The Nov 9, 2026 point was produced from market data through Nov 9, with credit/rate data through Nov 6 and WTI through Nov 3. The Nov 16, 2026 point uses market data generally through Nov 16, credit/rates through Nov 13, WTI through Nov 11, and flow windows through Nov 13. The Nov 23, 2026 point uses market data generally through Nov 23, gold and Bitcoin refreshed at Nov 24 00:29 UTC, credit/rates through Nov 20, WTI through Nov 17, and flow windows through Nov 23. The Nov 30 point uses last observations on or before the brief date and each reference date, including gold on Nov 27, BTC on Nov 29, WTI on Nov 24, and Treasury and spread data on Nov 27. The Dec 7 point uses prior available observations for BTC (Dec 6), rates and credit (Dec 4), and WTI (Dec 1); all references use observations on or before the respective target dates."
+  "notes": "Apr 19 / Apr 20 duplicate weekly points were collapsed into a single Apr 20 entry. Weekly index values for Mar 23 / Mar 30 / Apr 13 for IWM, EFA, EEM, and BTC are reasonable approximations; Apr 20 values match the Apr 17/20 published levels. Aug 28 through Oct 23 allocation calls were reconstructed in the October 26 retrospective; commodities are neutral because the retrospective did not issue an explicit commodities call. Nasdaq / US Growth was added as a formal recommendation on Oct 23; earlier recommendation points are unavailable. Historical tooltip values use the closest available observation on or before each brief date and its 7-day, 30-day, and 365-day reference dates. The Nov 9, 2026 point was produced from market data through Nov 9, with credit/rate data through Nov 6 and WTI through Nov 3. The Nov 16, 2026 point uses market data generally through Nov 16, credit/rates through Nov 13, WTI through Nov 11, and flow windows through Nov 13. The Nov 23, 2026 point uses market data generally through Nov 23, gold and Bitcoin refreshed at Nov 24 00:29 UTC, credit/rates through Nov 20, WTI through Nov 17, and flow windows through Nov 23. The Nov 30 point uses last observations on or before the brief date and each reference date, including gold on Nov 27, BTC on Nov 29, WTI on Nov 24, and Treasury and spread data on Nov 27. The Dec 7 point uses prior available observations for BTC (Dec 6), rates and credit (Dec 4), and WTI (Dec 1); all references use observations on or before the respective target dates. The Dec 14 point uses gold, rates and credit through Dec 11, Bitcoin through Dec 13, and WTI through Dec 8. Reference observations are on or before each target date."
 }
