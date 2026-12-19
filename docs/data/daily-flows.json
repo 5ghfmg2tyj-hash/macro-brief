@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:15:06Z",
+  "updatedAt": "2026-12-19T02:05:27Z",
   "bootstrapVersion": 6,
   "series": [
     {
@@ -4168,6 +4168,22 @@
     {
       "date": "2026-12-17",
       "flows": {
+        "usLarge": 3.636,
+        "nasdaq": 2.072,
+        "usSmid": 0.393,
+        "intlDev": 0.107,
+        "em": 0.105,
+        "gold": 0.132,
+        "bitcoin": 0.099,
+        "hy": 0.21,
+        "ig": -0.198,
+        "treas": -0.274,
+        "cash": 0.219
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "flows": {
         "usLarge": null,
         "nasdaq": null,
         "usSmid": null,
@@ -4182,7 +4198,7 @@
       }
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "flows": {
         "usLarge": null,
         "nasdaq": null,
